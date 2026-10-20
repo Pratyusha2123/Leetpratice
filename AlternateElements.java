@@ -1,5 +1,4 @@
 import java.util.ArrayList;
-
 public class AlternateElements {
     public static ArrayList<Integer> getAlternates(int[] arr) {
         ArrayList<Integer> result = new ArrayList<>();
