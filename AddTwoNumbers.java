@@ -1,6 +1,4 @@
 public class AddTwoNumbers {
-
-    // Move the ListNode class INSIDE the main class
     static class ListNode {
         int val;
         ListNode next;
@@ -9,7 +7,6 @@ public class AddTwoNumbers {
             this.val = val;
         }
     }
-
     public static ListNode addTwoNumbers(ListNode l1, ListNode l2) {
         ListNode dummy = new ListNode(0);
         ListNode current = dummy;
@@ -35,14 +32,12 @@ public class AddTwoNumbers {
 
         return dummy.next;
     }
-
     public static void print(ListNode head) {
         while (head != null) {
             System.out.print(head.val + " ");
             head = head.next;
         }
     }
-
     public static void main(String[] args) {
         ListNode l1 = new ListNode(2);
         l1.next = new ListNode(4);
