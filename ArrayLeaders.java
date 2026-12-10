@@ -9,18 +9,15 @@ public class ArrayLeaders {
 
         int maxFromRight = arr[n - 1];
         result.add(maxFromRight);
-
         for (int i = n - 2; i >= 0; i--) {
             if (arr[i] >= maxFromRight) {
                 maxFromRight = arr[i];
                 result.add(maxFromRight);
             }
         }
-
         Collections.reverse(result);
         return result;
     }
-
     public static void main(String[] args) {
 
         int[] arr1 = {16, 17, 4, 3, 5, 2};
